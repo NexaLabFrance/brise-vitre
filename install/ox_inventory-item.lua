@@ -1,5 +1,5 @@
 ['brise_vitre'] = {
-    label = 'Brise-vitre de secours',
+    label = 'Brise-vitre',
     description = 'Casse les vitres des véhicules',
     weight = 180,
     stack = false,
