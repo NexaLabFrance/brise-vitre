@@ -5,5 +5,5 @@
     stack = false,
     close = true,
     consume = 0,
-    client = { export = 'bspp_brisevitre.utiliser' },
+    client = { export = 'brise-vitre.utiliser' },
 },
